@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIF Gallery</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #f7f7f7;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+    }
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      max-width: 800px;
+      width: 100%;
+    }
+    .gif-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    .gif-card img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    h1 {
+      color: #333;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Hosted GIFs</h1>
+  <div class="gallery">
+    <div class="gif-card">
+      <h2>Magic Bag</h2>
+      <img src="magic-bag.gif" alt="Magic Bag GIF">
+    </div>
+    <div class="gif-card">
+      <h2>Blooming Rose</h2>
+      <img src="blooming-rose.gif" alt="Blooming Rose GIF">
+    </div>
+  </div>
+</body>
+</html>
